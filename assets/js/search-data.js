@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cycling/";
           },
-        },{id: "post-first-regulate-cannabis-cultivation-licence-it-after",
+        },{id: "post-whatever-nepal-decides-on-cannabis-it-should-first-document-its-landraces",
+      
+        title: 'Whatever Nepal decides on cannabis, it should first document its landraces <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+      
+      description: "Kathmandu Post opinion piece on why Nepal should document and conserve its indigenous cannabis landraces before any move toward commercial cultivation",
+      section: "Posts",
+      handler: () => {
+        
+          window.open("https://kathmandupost.com/columns/2026/07/12/whatever-nepal-decides-on-cannabis-it-should-first-document-its-landraces", "_blank");
+        
+      },
+    },{id: "post-first-regulate-cannabis-cultivation-licence-it-after",
       
         title: 'First regulate cannabis cultivation. Licence it after <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
       
