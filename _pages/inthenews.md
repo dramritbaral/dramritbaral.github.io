@@ -9,6 +9,10 @@ nav_order: 8
 
 ## Featured Articles
 
+- **Q&A: Before we get high on the cannabis law, let's measure the plant**  
+  *The Kathmandu Post* (November 9, 2026)  
+  [Read the interview](https://kathmandupost.com/interviews/2026/11/09/q-a-before-we-get-high-on-the-cannabis-law-let-s-measure-the-plant)
+
 - **Estimates of Cannabis and Classic Psychedelic Use Among Older U.S. Cancer Survivors**  
   *OncoDaily* (April 25, 2026)  
   [Read the article](https://oncodaily.com/voices/amrit-baral-490918)
@@ -28,6 +32,12 @@ nav_order: 8
 - **From Doctoral Training to National Impact**  
   *University of Miami Miller School of Medicine* (July 25, 2025)  
   [Read the article](https://www.publichealth.med.miami.edu/news/news-releases/2025/from-doctoral-training-to-national-impact/index.html)
+
+## Podcasts
+
+- **What Really Happens to Your Brain When You Smoke Cannabis?**  
+  *Sushant Pradhan Podcast*, Episode 644 (November 4, 2026)  
+  [Listen to the episode](https://podcast7e6.podbean.com/e/ep-644-what-really-happens-to-your-brain-when-you-smoke-cannabis-dr-amrit-baral/)
 
 ## Videos
 
