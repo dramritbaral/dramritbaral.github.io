@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cycling/";
           },
-        },{id: "post-whatever-nepal-decides-on-cannabis-it-should-first-document-its-landraces",
+        },{id: "post-nepal-39-s-psychedelic-mushrooms-need-experts-not-hype",
+      
+        title: 'Nepal&#39;s psychedelic mushrooms need experts, not hype <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+      
+      description: "Kathmandu Post opinion piece on why Nepal should put scientific expertise and public-health safeguards ahead of an unregulated psychedelic mushroom market",
+      section: "Posts",
+      handler: () => {
+        
+          window.open("https://kathmandupost.com/columns/2026/11/14/nepal-s-psychedelic-mushrooms-need-experts-not-hype", "_blank");
+        
+      },
+    },{id: "post-whatever-nepal-decides-on-cannabis-it-should-first-document-its-landraces",
       
         title: 'Whatever Nepal decides on cannabis, it should first document its landraces <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
       
