@@ -33,13 +33,10 @@ nav_order: 8
   *University of Miami Miller School of Medicine* (July 25, 2025)  
   [Read the article](https://www.publichealth.med.miami.edu/news/news-releases/2025/from-doctoral-training-to-national-impact/index.html)
 
-## Podcasts
-
-- **What Really Happens to Your Brain When You Smoke Cannabis?**  
-  *Sushant Pradhan Podcast*, Episode 644 (November 4, 2026)  
-  [Listen to the episode](https://podcast7e6.podbean.com/e/ep-644-what-really-happens-to-your-brain-when-you-smoke-cannabis-dr-amrit-baral/)
-
 ## Videos
+
+- **What Really Happens to Your Brain When You Smoke Cannabis? - Dr. Amrit Baral, Sushant Pradhan Podcast Ep. 644 (November 2026)**  
+  [Watch on YouTube](https://www.youtube.com/watch?v=g4s6QETLEGE) · [Listen to the podcast](https://podcast7e6.podbean.com/e/ep-644-what-really-happens-to-your-brain-when-you-smoke-cannabis-dr-amrit-baral/)
 
 - **Cannabis Use in Cancer Patients- Dr. Amrit Baral, ASCO 2024**  
   [Watch on YouTube](https://www.youtube.com/watch?v=f-VgDA1xotk)
