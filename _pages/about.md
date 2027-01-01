@@ -10,7 +10,8 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p><a href="https://www.thrulresearchlab.com/team" target="_blank">Department of Mental Health</a>,</p>
-    <p>Johns Hopkins University <span style="white-space: nowrap;">Bloomberg School of Public Health</span>,</p>
+    <p><span style="white-space: nowrap;">Bloomberg School of Public Health</span>,</p>
+    <p>Johns Hopkins University,</p>
     <p>1812 Ashland Ave,</p>
     <p>Baltimore MD, 21205</p>
 
