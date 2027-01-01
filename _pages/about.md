@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: <strong>Johns Hopkins University Bloomberg School of Public Health</strong>
+subtitle: <strong>Physician-scientist &amp; Epidemiologist</strong><br><strong>NIDA T32 Postdoctoral Fellow</strong><br><strong>Johns Hopkins University Bloomberg School of Public Health</strong>
 
 profile:
   align: right
